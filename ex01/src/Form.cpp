@@ -19,9 +19,9 @@ Form::Form() : _name("Random Form"), _gradeToSign(75), _gradeToEx(25), _isSigned
 
 Form::Form(const std::string &name, const int &toSign, const int &toEx) : _name(name), _gradeToSign(toSign), _gradeToEx(toEx), _isSigned(false)
 {
-	if (this->_gradeToEx < 1)
+	if (this->_gradeToEx < 1 || this->_gradeToSign < 1)
 		throw GradeTooHighException();
-	else if (this->_gradeToEx > 150)
+	else if (this->_gradeToEx > 150 || this->_gradeToSign > 150)
 		throw GradeTooLowException();
 }
 

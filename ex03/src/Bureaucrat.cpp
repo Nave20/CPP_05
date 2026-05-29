@@ -14,7 +14,7 @@
 #include "../inc/Bureaucrat.hpp"
 #include "../inc/AForm.hpp"
 
-Bureaucrat::Bureaucrat() : _name("Bob"), _grade(75) {}
+Bureaucrat::Bureaucrat() : _name("Bob"), _grade(150) {}
 
 Bureaucrat::Bureaucrat(const std::string &name, const int grade) : _name(name), _grade(grade)
 {
@@ -42,6 +42,11 @@ void Bureaucrat::signForm(AForm &f)
 	{
 		std::cout << *this << " couldn't sign '" << f.getName() << "' because of "<< e.what() << std::endl;
 	}
+}
+
+void Bureaucrat::executeForm(AForm const & form)
+{
+	form.execute(*this);
 }
 
 Bureaucrat::Bureaucrat(const Bureaucrat &other) : _name(other._name), _grade(other._grade) {}

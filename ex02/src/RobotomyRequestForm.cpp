@@ -39,7 +39,7 @@ void RobotomyRequestForm::execute(Bureaucrat const &executor) const
 	int rand = std::rand();
 	if (rand % 2 == 0)
 	{
-		std::cout << "Robotomy on " << this->getTarget() << " succeded !" << std::endl;
+		std::cout << "Robotomy on " << this->getTarget() << " succeeded !" << std::endl;
 	}
 	else
 	{

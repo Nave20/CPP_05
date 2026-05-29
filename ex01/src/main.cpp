@@ -22,7 +22,9 @@ int main(void)
 	{
 		Bureaucrat b("Alphred", 140);
 		Bureaucrat b2("Jean", 1);
+
 		Form a;
+		Form a2("Ouioui baguette", 1, 25);
 
 		std::cout << b << std::endl;
 		std::cout << b2 << std::endl;
@@ -30,6 +32,10 @@ int main(void)
 		std::cout << a << std::endl;
 		b.signForm(a);
 		std::cout << a << std::endl;
+
+		std::cout << a2 << std::endl;
+		b2.signForm(a2);
+		std::cout << a2 << std::endl;
 
 		b2.signForm(a);
 		std::cout << a << std::endl;

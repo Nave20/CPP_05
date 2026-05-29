@@ -27,6 +27,7 @@ class Bureaucrat
 		virtual ~Bureaucrat();
 
 		void		signForm(AForm &f);
+		void		executeForm(AForm const & form);
 
 		std::string	getName() const;
 		int			getGrade() const;

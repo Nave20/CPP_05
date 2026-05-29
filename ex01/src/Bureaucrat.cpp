@@ -16,7 +16,7 @@
 #include <iostream>
 #include "../inc/Bureaucrat.hpp"
 
-Bureaucrat::Bureaucrat() : _name("Bob"), _grade(75) {}
+Bureaucrat::Bureaucrat() : _name("Bob"), _grade(150) {}
 
 Bureaucrat::Bureaucrat(const std::string &name, const int grade) : _name(name), _grade(grade)
 {
