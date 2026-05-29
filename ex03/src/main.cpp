@@ -31,13 +31,16 @@ int main(void)
 		RobotomyRequestForm r("test");
 
 		b2.signForm(a);
-		a.execute(b2);
+		b2.executeForm(a);
 		std::cout << std::endl;
 		b2.signForm(s);
-		s.execute(b2);
+		b2.executeForm(s);
 		std::cout << std::endl;
 		b2.signForm(r);
-		r.execute(b2);
+		b2.executeForm(r);
+		std::cout << std::endl;
+		b2.signForm(a);
+		b.executeForm(a);
 		std::cout << std::endl;
 		std::cout << std::endl;
 		Intern i;
